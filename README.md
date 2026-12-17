@@ -15,7 +15,7 @@ An analysis of smart device fitness data to unlock new growth opportunities for 
 
 ## Key Insights & Dashboard
 
-![Bellabeat analysis dashboard: average daily steps, users reaching 10,000 steps, peak hour and least active day, with charts of steps over time, by weekday, by step range and by hour]
+[Bellabeat analysis dashboard: average daily steps, users reaching 10,000 steps, peak hour and least active day, with charts of steps over time, by weekday, by step range and by hour]
 <img width="2400" height="2346" alt="dashboard" src="https://github.com/user-attachments/assets/03c21f80-4fda-4b53-8bac-cc67731249ee" />
 
 
