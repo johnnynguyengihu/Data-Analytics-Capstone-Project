@@ -14,11 +14,10 @@ An analysis of smart device fitness data to unlock new growth opportunities for 
 **Share:** Built a dashboard of daily, weekly and hourly activity patterns, using averages per user-day so that days with more users or more calendar occurrences don't count extra.
 
 ## Key Insights & Dashboard
-<!-- Add your Tableau Public link here:
-[View the Interactive Tableau Dashboard](https://public.tableau.com/...)
--->
 
-![Bellabeat analysis dashboard: average daily steps, users reaching 10,000 steps, peak hour and least active day, with charts of steps over time, by weekday, by step range and by hour](images/dashboard.png)
+![Bellabeat analysis dashboard: average daily steps, users reaching 10,000 steps, peak hour and least active day, with charts of steps over time, by weekday, by step range and by hour]
+<img width="2400" height="2346" alt="dashboard" src="https://github.com/user-attachments/assets/03c21f80-4fda-4b53-8bac-cc67731249ee" />
+
 
 **Key Findings:**
 * **Most users fall short of 10,000 steps.** Average daily steps are 7,638, and only 7 of 33 users average 10,000 or more.
